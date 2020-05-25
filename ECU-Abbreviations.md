@@ -1,8 +1,9 @@
 ECU|Name|Notes
 ---|---|---
-AP|Autopilot|Known as DAS
+AP|Autopilot|Known as DAS/APE in software
+APE|Autopilot ECU|Contains APE-A and APE-B processors
 BLEEP|Bluetooth Low Energy Endpoint|Left, right, centre, rear
-CP|Charge Port|Low voltage
+CP|Charge Port|Low voltage part 
 DAS|Driver Assistance System|Internal name for Autopilot
 DI|Drive Inverter|Rear Motor
 DIS|Drive Inverter Slave|Front Motor (AWD only)
@@ -15,11 +16,11 @@ HVBMS|Battery Management System|Inside HVC
 HVC|High Voltage Controller|
 HVP|High Voltage Processor|Inside HVC
 iBST|iBooster
-ICE|Infotainment Computer (Car Computer)|Contains MCU2 & AP HW2.5/3
+ICE|Car Computer|Contains MCU2 & AP HW2.5/3
 MCU|Media Control Unit|MCU2
 OCS|Occupant Classification System
 OHC|Overhead Console|Front & rear headliner
-PARK|Autopark
+PARK|Autopark|Connected to ultrasonic sensors
 PCS|Power Conversion System|DC-DC
 PM|Pedal Monitor|Inside DI
 PMS|Pedal Monitor Slave|Inside DIS
